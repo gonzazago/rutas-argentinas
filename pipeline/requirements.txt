@@ -1,0 +1,7 @@
+# Dependencias del pipeline geográfico. Rangos acotados a la versión mayor para evitar sorpresas.
+pyproj>=3.7,<4        # proyecciones (PROJ)
+shapely>=2.1,<3       # geometría vectorial
+rasterio>=1.4,<2      # lectura/escritura de rasters (DEM, heightmaps)
+osmium>=4.0,<5        # lectura de datos OSM desde Python (pyosmium)
+numpy>=2.1,<3
+pytest>=8,<10

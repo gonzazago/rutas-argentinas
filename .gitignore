@@ -1,0 +1,65 @@
+# macOS
+.DS_Store
+
+# Datos geográficos descargados y generados (pesados, regenerables)
+data/raw/*
+data/out/*
+!data/raw/.gitkeep
+!data/out/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# ---------- Unity (proyecto en game/) ----------
+game/[Ll]ibrary/
+game/[Tt]emp/
+game/[Oo]bj/
+game/[Bb]uild/
+game/[Bb]uilds/
+game/[Ll]ogs/
+game/[Uu]ser[Ss]ettings/
+game/[Mm]emoryCaptures/
+game/[Rr]ecordings/
+
+# Addressables: contenido generado
+game/[Ss]erverData/
+game/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+game/[Aa]ssets/[Ss]treamingAssets/aa*
+
+# Archivos generados por IDEs
+game/.vs/
+game/.vscode/
+game/.idea/
+game/.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Reportes de crash y builds
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Secretos
+.env

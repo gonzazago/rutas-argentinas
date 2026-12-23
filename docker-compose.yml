@@ -1,0 +1,16 @@
+services:
+  pipeline:
+    build:
+      context: .
+      dockerfile: docker/pipeline/Dockerfile
+    image: rutas-argentinas/pipeline:dev
+    working_dir: /workspace/pipeline
+    volumes:
+      # Código del pipeline: se edita en la Mac y se ejecuta en el contenedor.
+      - ./pipeline:/workspace/pipeline
+      # Datos crudos y artefactos generados (fuera de git).
+      - ./data:/workspace/data
+    environment:
+      DATA_DIR: /workspace/data
+    tty: true
+    stdin_open: true
