@@ -6,6 +6,102 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Mundo_RN226.unity
+    guid: cc21d02258e974a65b236dead9df57f6
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_33_m20.unity
+    guid: e70141e6b0c6a49ae9f5a771d3dc03da
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_33_m19.unity
+    guid: 31f9485ad48324844ab3c9e1a3096b38
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_34_m21.unity
+    guid: 4aaa4f547f1ab41bfaa0fdfe6a475dd5
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_34_m20.unity
+    guid: ffa0d0449f6ae4dabbd02fc569b3aab8
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_34_m19.unity
+    guid: 612f392b694104c5ba2a5cc6c10a1ed6
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_35_m22.unity
+    guid: 03219b496ba8842a08ec252bcfe0fa01
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_35_m21.unity
+    guid: c4cb02a74196a4801912326c8a931f37
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_35_m20.unity
+    guid: 1a40d96398136430886cfcf012ddd8c2
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_35_m19.unity
+    guid: d545afdb3590c48fdacb8fdc9434f71f
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_36_m23.unity
+    guid: bc17235ec993f4668ab96c868618fe41
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_36_m22.unity
+    guid: 36316663f79844904b85af857197504d
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_36_m21.unity
+    guid: 16b79d386ff5e4b06b7cc8a24dd55ff9
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_36_m20.unity
+    guid: f0e8a7e8b718f48dbbbfb4106659976a
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_37_m24.unity
+    guid: 047c6042e868a431f8747443d504b4f1
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_37_m23.unity
+    guid: 09946815ce2f2499ca38ca93bbc8ad57
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_37_m22.unity
+    guid: 883963241a3544a478dda9feb88c12bd
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_37_m21.unity
+    guid: 5386ae31903fc476e96e1e71de42dcce
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_38_m24.unity
+    guid: fc0ec75ce1bdd4d8c849a2f6d303f875
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_38_m23.unity
+    guid: b6aec1f2264c34f62a57c8a8258a3842
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_38_m22.unity
+    guid: 67d06e7685b8a4820b25d37d0a8c558e
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_39_m25.unity
+    guid: 89a507dbdaa3044179cfd8a4061f49d9
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_39_m24.unity
+    guid: fcf3916b696ac4da1a55fccd6b2b0496
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_39_m23.unity
+    guid: 2b08644b6a8e541f08040a3d932cc7bb
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_39_m22.unity
+    guid: 7e146afa8c67748988a9d988bac19069
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_40_m26.unity
+    guid: 388ea6fb58aca4a3e8a06c1e95ca4659
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_40_m25.unity
+    guid: 6485b73b6088446edba9d5e3e8bdf416
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_40_m24.unity
+    guid: 283cb3f4f984e4d729f02e1af634f48d
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_40_m23.unity
+    guid: e5588545eb41b4d6fb64c60ad8d2ff92
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_41_m26.unity
+    guid: 23cc995c887324dddad3fc5c6b59f9f9
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_41_m25.unity
+    guid: acf418137830b409b8ad8ab84f52177d
+  - enabled: 1
+    path: Assets/Scenes/Mundo/e04/tile_41_m24.unity
+    guid: 4f277db80544a43679b163e2dc03b647
+  - enabled: 1
     path: Assets/Scenes/Sandbox_Manejo.unity
     guid: 57bdb9af3ac28495e9096a12599d53bd
   m_configObjects:

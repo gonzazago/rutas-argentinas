@@ -104,10 +104,19 @@ Resultado: **el conjunto tractor + semi cargado arranca y se mueve.**
 - Ninguno de los dos problemas se veía en el armado: aparecieron recién al simular. Medir con el HUD
   de diagnóstico (torque, frenos, ruedas en piso, carga en el perno) fue lo que permitió aislarlos.
 
-## Pendiente
+## Resultado final
 
-- Curvas con el semi cargado y vacío (arrastre por adentro, vuelco del semi).
-- Frenada fuerte en recta y en curva (tijeretazo).
-- Comparar Fixed Timestep 0,02 contra 0,01.
-- Conclusión del experimento: ¿alcanza WheelCollider o conviene evaluar NWH?
+Pruebas de curvas (semi cargado y vacío), frenada en recta y frenada en curva: **positivas**,
+según la prueba del responsable del proyecto. Todo con Fixed Timestep de 0,02 s (el valor por defecto).
 
+## Conclusión
+
+El WheelCollider nativo alcanza para la Fase 0 y el vertical slice, incluyendo el conjunto
+tractor + semirremolque. No se evalúan assets pagos (NWH, Edy's) por ahora. Decisión registrada
+en [ADR-0003](../adr/0003-fisica-de-vehiculos.md).
+
+Pendientes que no bloquean:
+
+- Caja de cambios y curva de torque del motor (hoy el torque en rueda es constante).
+- Medición de fps con tráfico y terreno real.
+- Comparar Fixed Timestep 0,02 contra 0,01 si aparecen inestabilidades.

@@ -39,3 +39,7 @@
 *.ttf   filter=lfs diff=lfs merge=lfs -text
 *.otf   filter=lfs diff=lfs merge=lfs -text
 *.zip   filter=lfs diff=lfs merge=lfs -text
+
+# Assets geográficos generados por el importador (terreno, mallas de ruta): pesados y regenerables
+game/Assets/Data/Geo/**/*.asset filter=lfs diff=lfs merge=lfs -text
+game/Assets/Data/Geo/*.asset    filter=lfs diff=lfs merge=lfs -text

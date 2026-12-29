@@ -80,7 +80,7 @@ namespace RutasArgentinas.EditorTools
 
         // ------------------------------------------------------------------ specs
 
-        private static VehicleSpec LoadOrCreateSpec(string assetName, Action<VehicleSpec> configure)
+        internal static VehicleSpec LoadOrCreateSpec(string assetName, Action<VehicleSpec> configure)
         {
             string path = $"{SpecsFolder}/{assetName}.asset";
             VehicleSpec spec = AssetDatabase.LoadAssetAtPath<VehicleSpec>(path);
@@ -95,7 +95,7 @@ namespace RutasArgentinas.EditorTools
             return spec;
         }
 
-        private static void EnsureFolder(string path)
+        internal static void EnsureFolder(string path)
         {
             string[] parts = path.Split('/');
             string current = parts[0];
@@ -107,7 +107,7 @@ namespace RutasArgentinas.EditorTools
             }
         }
 
-        private static void ConfigureCar(VehicleSpec s)
+        internal static void ConfigureCar(VehicleSpec s)
         {
             s.displayName = "Auto de prueba";
             s.massKg = 1500f;
@@ -143,7 +143,7 @@ namespace RutasArgentinas.EditorTools
             s.bodyColor = new Color(0.2f, 0.4f, 0.85f);    // azul
         }
 
-        private static void ConfigureTruck(VehicleSpec s)
+        internal static void ConfigureTruck(VehicleSpec s)
         {
             // Tractor 6x4 sin semirremolque: ~8,5 t, dirección delantera, dos ejes traseros motrices.
             s.displayName = "Camión de prueba (tractor 6x4)";
@@ -188,7 +188,7 @@ namespace RutasArgentinas.EditorTools
             s.bodyColor = new Color(0.8f, 0.15f, 0.1f);    // rojo
         }
 
-        private static void ConfigureTrailer(VehicleSpec s)
+        internal static void ConfigureTrailer(VehicleSpec s)
         {
             // Semirremolque tri-eje de 13,5 m. Vacío ~7 t; con 23 t de carga queda en ~30 t.
             s.displayName = "Semirremolque tri-eje";
@@ -230,7 +230,7 @@ namespace RutasArgentinas.EditorTools
         private static readonly Vector3 FifthWheelOnTractor = new Vector3(0f, 1.3f, -2.1f);
         private static readonly Vector3 KingpinOnTrailer = new Vector3(0f, 1.35f, 0f);
 
-        private static void CreateCoupledTrailer(VehicleController tractor, VehicleSpec spec)
+        internal static void CreateCoupledTrailer(VehicleController tractor, VehicleSpec spec)
         {
             // Se ubica el semi de modo que su perno rey coincida con la quinta rueda del tractor.
             Vector3 couplingWorld = tractor.transform.TransformPoint(FifthWheelOnTractor);
@@ -307,7 +307,7 @@ namespace RutasArgentinas.EditorTools
             }
         }
 
-        private static GameObject CreateVehicle(string name, VehicleSpec spec, Vector3 position)
+        internal static GameObject CreateVehicle(string name, VehicleSpec spec, Vector3 position)
         {
             GameObject root = CreateWheeledBody<VehicleController>(name, spec, position, out SerializedObject so);
 
@@ -425,7 +425,7 @@ namespace RutasArgentinas.EditorTools
         /// Material URP guardado como asset. Si se asignara un material creado solo en memoria,
         /// la escena guardaría una referencia vacía y el objeto se vería rosa al reabrirla.
         /// </summary>
-        private static Material GetOrCreateMaterial(string materialName, Color color)
+        internal static Material GetOrCreateMaterial(string materialName, Color color)
         {
             string path = $"{MaterialsFolder}/{materialName}.mat";
             Material material = AssetDatabase.LoadAssetAtPath<Material>(path);
@@ -442,7 +442,7 @@ namespace RutasArgentinas.EditorTools
             return material;
         }
 
-        private static void SetupCamera(GameObject firstVehicle)
+        internal static void SetupCamera(GameObject firstVehicle)
         {
             Camera cam = Camera.main;
             if (cam == null)

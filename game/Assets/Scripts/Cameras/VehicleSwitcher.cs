@@ -1,5 +1,6 @@
 using System.Linq;
 using RutasArgentinas.Vehicles;
+using RutasArgentinas.World;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -16,6 +17,12 @@ namespace RutasArgentinas.Cameras
         private VehicleController[] _vehicles = new VehicleController[0];
         private int _activeIndex;
         private InputAction _nextAction;
+
+        /// <summary>Vehículo que maneja el jugador ahora (lo usan el streaming y el origen flotante).</summary>
+        public static VehicleController Active { get; private set; }
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetStatics() => Active = null;
 
         private void Awake()
         {
@@ -56,6 +63,9 @@ namespace RutasArgentinas.Cameras
             }
 
             VehicleController active = _vehicles[_activeIndex];
+            Active = active;
+            FloatingOrigin origin = FindAnyObjectByType<FloatingOrigin>();
+            if (origin != null) origin.SetFocus(active.transform);
             VehicleSpec spec = active.Spec;
             _camera.SetTarget(active.transform, active.CockpitAnchor,
                 spec != null ? spec.chaseDistance : 7f,
